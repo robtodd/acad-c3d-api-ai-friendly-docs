@@ -1,0 +1,31 @@
+### Description
+
+This class represents a menu item that references a macro. It is used by both mouse buttons and tablet buttons. All constructors take a parent argument and add the newly created item to the parent.
+
+### Class Hierarchy
+
+```
+Autodesk.AutoCAD.Customization.ElementBase
+    Autodesk.AutoCAD.Customization.VersionableElement
+        Autodesk.AutoCAD.Customization.CustomizationElement
+        Autodesk.AutoCAD.Customization.IReference
+            Autodesk.AutoCAD.Customization.CustomizationReference
+                Autodesk.AutoCAD.Customization.ButtonItem
+```
+
+### Visual Basic
+
+```
+Public Class ButtonItem
+Inherits CustomizationReference
+```
+
+### C#
+
+```
+public class ButtonItem : CustomizationReference;
+```
+
+### Links
+
+[ButtonItem Constructor](https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-__OVERLOADED_ButtonItem_Autodesk_AutoCAD_Customization_ButtonItem.html), [ButtonItem Properties](https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-__MEMBERTYPE_Properties_Autodesk_AutoCAD_Customization_ButtonItem.html)

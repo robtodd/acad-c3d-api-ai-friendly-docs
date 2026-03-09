@@ -1,0 +1,36 @@
+Specifies how to resolve conflicts (the same name for an existing style and a new imported style) when exporting styles to another drawing using StyleBase::ExportTo().
+
+**Namespace:** [Autodesk.Civil](_index.md)\
+**Assembly:** AeccDbMgd (in AeccDbMgd.dll) Version: 13.5.3784.0
+
+## Syntax
+
+#### C#
+
+```
+public enum StyleConflictResolverType
+```
+
+#### Visual Basic
+
+```
+Public Enumeration StyleConflictResolverType
+```
+
+#### Visual C++
+
+```
+public enum class StyleConflictResolverType
+```
+
+## Members
+
+|  | Member name | Value | Description |
+|  | Ignore | 0 |  |
+|  | Rename | 1 |  |
+|  | Override | 2 |  |
+|  | CancelRemaining | 3 |  |
+
+## See Also
+
+[Autodesk.Civil Namespace](_index.md)

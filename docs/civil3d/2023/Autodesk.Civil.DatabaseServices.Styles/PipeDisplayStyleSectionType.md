@@ -1,0 +1,35 @@
+Specifies the display style type when the pipe is displayed in section view.
+
+**Namespace:** [Autodesk.Civil.DatabaseServices.Styles](_index.md)\
+**Assembly:** AeccDbMgd (in AeccDbMgd.dll) Version: 13.5.3784.0
+
+## Syntax
+
+#### C#
+
+```
+public enum PipeDisplayStyleSectionType
+```
+
+#### Visual Basic
+
+```
+Public Enumeration PipeDisplayStyleSectionType
+```
+
+#### Visual C++
+
+```
+public enum class PipeDisplayStyleSectionType
+```
+
+## Members
+
+|  | Member name | Value | Description |
+|  | CrossingPipeInsideWall | 6 |  |
+|  | CrossingPipeOutsideWall | 7 |  |
+|  | CrossingPipeHatch | 8 |  |
+
+## See Also
+
+[Autodesk.Civil.DatabaseServices.Styles Namespace](_index.md)

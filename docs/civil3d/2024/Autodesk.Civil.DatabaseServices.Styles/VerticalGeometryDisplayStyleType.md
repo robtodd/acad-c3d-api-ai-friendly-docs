@@ -1,0 +1,45 @@
+Defines VerticalGeometryBandStyle display style type.
+
+\
+\
+**Namespace:** [Autodesk.Civil.DatabaseServices.Styles](_index.md)\
+**Assembly:** AeccDbMgd (in AeccDbMgd.dll) Version: 13.6.2020.0
+
+## Syntax
+
+#### C#
+
+```
+public enum VerticalGeometryDisplayStyleType
+```
+
+#### VB
+
+```
+Public Enumeration VerticalGeometryDisplayStyleType
+```
+
+#### C++
+
+```
+public enum class VerticalGeometryDisplayStyleType
+```
+
+## Members
+
+| Member name | Value | Description |
+| --- | --- | --- |
+| Border | 0 |  |
+| TitleBox | 1 |  |
+| TitleBoxText | 2 |  |
+| Ticks | 3 |  |
+| TangentLabels | 4 |  |
+| CurveLabels | 5 |  |
+| TangentGeometry | 6 |  |
+| CurveGeometry | 7 |  |
+
+## See Also
+
+#### Reference
+
+[Autodesk.Civil.DatabaseServices.Styles Namespace](_index.md)

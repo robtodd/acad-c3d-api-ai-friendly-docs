@@ -1,0 +1,27 @@
+### Description
+
+This is class Autodesk.Windows.RibbonPanelSpacer.
+
+### Class Hierarchy
+
+```
+Autodesk.Windows.RibbonPanelSource
+    Autodesk.Windows.RibbonPanelSpacer
+```
+
+### Visual Basic
+
+```
+Public Class RibbonPanelSpacer
+Inherits RibbonPanelSource
+```
+
+### C#
+
+```
+public class RibbonPanelSpacer : RibbonPanelSource;
+```
+
+### Links
+
+[RibbonPanelSpacer Properties](https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-__MEMBERTYPE_Properties_Autodesk_Windows_RibbonPanelSpacer.html)

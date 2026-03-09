@@ -1,0 +1,25 @@
+### Description
+
+This class represents a dialog box that allows the user to choose a linetype.
+
+### Class Hierarchy
+
+```
+Autodesk.AutoCAD.Windows.LinetypeDialog
+```
+
+### Visual Basic
+
+```
+Public sealed Class LinetypeDialog
+```
+
+### C#
+
+```
+public sealed class LinetypeDialog;
+```
+
+### Links
+
+[LinetypeDialog Methods](https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-__MEMBERTYPE_Methods_Autodesk_AutoCAD_Windows_LinetypeDialog.html), [LinetypeDialog Properties](https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-__MEMBERTYPE_Properties_Autodesk_AutoCAD_Windows_LinetypeDialog.html)

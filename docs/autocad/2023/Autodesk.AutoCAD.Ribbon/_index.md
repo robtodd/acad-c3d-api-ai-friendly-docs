@@ -1,0 +1,56 @@
+### Description
+
+This is namespace Autodesk.AutoCAD.Ribbon.
+
+### Dynamic-Link Library (DLL)
+
+AcWindows.dll
+
+### Classes
+
+| Class | Description |
+| --- | --- |
+| [ArrayDataSource](ArrayDataSource.md) | This is class Autodesk.AutoCAD.Ribbon.ArrayDataSource. |
+| [BlockImageCache](BlockImageCache.md) | This is class Autodesk.AutoCAD.Ribbon.BlockImageCache. |
+| [BothTrueSystemVariablesToIsEnableConverter](BothTrueSystemVariablesToIsEnableConverter.md) | This is class Autodesk.AutoCAD.Ribbon.BothTrueSystemVariablesToIsEnableConverter. |
+| [CachedImageConverter](CachedImageConverter.md) | This is class Autodesk.AutoCAD.Ribbon.CachedImageConverter. |
+| [CachedImageMultiToSingleConverter](CachedImageMultiToSingleConverter.md) | This is class Autodesk.AutoCAD.Ribbon.CachedImageMultiToSingleConverter. |
+| [ColorThemeConverter](ColorThemeConverter.md) | This is class Autodesk.AutoCAD.Ribbon.ColorThemeConverter. |
+| [DimStyleImageProvider](DimStyleImageProvider.md) | This is class Autodesk.AutoCAD.Ribbon.DimStyleImageProvider. |
+| [DynamicLargeIconConverter](DynamicLargeIconConverter.md) | This is class Autodesk.AutoCAD.Ribbon.DynamicLargeIconConverter. |
+| [ExtensionMethod](ExtensionMethod.md) | This is class Autodesk.AutoCAD.Ribbon.ExtensionMethod. |
+| [FocusableDoubleToStringConverter](FocusableDoubleToStringConverter.md) | This is class Autodesk.AutoCAD.Ribbon.FocusableDoubleToStringConverter. |
+| [GalleryImageCache](GalleryImageCache.md) | This is class Autodesk.AutoCAD.Ribbon.GalleryImageCache. |
+| [GalleryNamedImage](GalleryNamedImage.md) | This is class Autodesk.AutoCAD.Ribbon.GalleryNamedImage. |
+| [GalleryNonCacheableImage](GalleryNonCacheableImage.md) | This is class Autodesk.AutoCAD.Ribbon.GalleryNonCacheableImage. |
+| [GeomapRibbonDataBoundDropDown](GeomapRibbonDataBoundDropDown.md) | This is class Autodesk.AutoCAD.Ribbon.GeomapRibbonDataBoundDropDown. |
+| [GetFileName](GetFileName.md) | This is class Autodesk.AutoCAD.Ribbon.GetFileName. |
+| [GetFileNameWithExt](GetFileNameWithExt.md) | This is class Autodesk.AutoCAD.Ribbon.GetFileNameWithExt. |
+| [GetFolderPath](GetFolderPath.md) | This is class Autodesk.AutoCAD.Ribbon.GetFolderPath. |
+| [HighlightVisibility](HighlightVisibility.md) | This is class Autodesk.AutoCAD.Ribbon.HighlightVisibility. |
+| [InactiveTextColorConverter](InactiveTextColorConverter.md) | This is class Autodesk.AutoCAD.Ribbon.InactiveTextColorConverter. |
+| [KeepSelectionConverter](KeepSelectionConverter.md) | This is class Autodesk.AutoCAD.Ribbon.KeepSelectionConverter. |
+| [MLeaderStyleImageProvider](MLeaderStyleImageProvider.md) | This is class Autodesk.AutoCAD.Ribbon.MLeaderStyleImageProvider. |
+| [NegateIsDependentConverter](NegateIsDependentConverter.md) | This is class Autodesk.AutoCAD.Ribbon.NegateIsDependentConverter. |
+| [NullToVariesConverter](NullToVariesConverter.md) | This is class Autodesk.AutoCAD.Ribbon.NullToVariesConverter. |
+| [NullToVisibilityConverter](NullToVisibilityConverter.md) | This is class Autodesk.AutoCAD.Ribbon.NullToVisibilityConverter. |
+| [ReadOnlyPropertyBridge](ReadOnlyPropertyBridge.md) | This is class Autodesk.AutoCAD.Ribbon.ReadOnlyPropertyBridge. |
+| [RGBColorToColorStringConverter](RGBColorToColorStringConverter.md) | This class is used to convert a color (RGB, AutoCAD, or OS) value to a named color string or convert... [more](RGBColorToColorStringConverter.md) |
+| [Ribbon2DViewStyleCombo](Ribbon2DViewStyleCombo.md) | This is class Autodesk.AutoCAD.Ribbon.Ribbon2DViewStyleCombo. |
+| [RibbonCommandButton](RibbonCommandButton.md) | This class represents command buttons within the ribbon. |
+| [RibbonPaletteSet](RibbonPaletteSet.md) | This class represents a ribbon palette set. An object of this type may be created through the `RibbonServices.CreateRibbonPaletteSet` method. |
+| [RibbonServices](RibbonServices.md) | This class creates an object which assists the ribbon palette class by providing event arguments. |
+| [RibbonUtilContent](RibbonUtilContent.md) | This is class Autodesk.AutoCAD.Ribbon.RibbonUtilContent. |
+| [ShowNewHighlights](ShowNewHighlights.md) | Used to determine whether ribbon controls, associated with a command that was updated or added in a product update, have... [more](ShowNewHighlights.md) |
+| [TableCellStyleImageProvider](TableCellStyleImageProvider.md) | This is class Autodesk.AutoCAD.Ribbon.TableCellStyleImageProvider. |
+| [TableStyleImageProvider](TableStyleImageProvider.md) | This is class Autodesk.AutoCAD.Ribbon.TableStyleImageProvider. |
+| [UpdateArrayConverter](UpdateArrayConverter.md) | This is class Autodesk.AutoCAD.Ribbon.UpdateArrayConverter. |
+| [VetoDetViewSelectionConverter](VetoDetViewSelectionConverter.md) | This is class Autodesk.AutoCAD.Ribbon.VetoDetViewSelectionConverter. |
+| [VetoSecViewSelectionConverter](VetoSecViewSelectionConverter.md) | This is class Autodesk.AutoCAD.Ribbon.VetoSecViewSelectionConverter. |
+| [ViewImageCache](ViewImageCache.md) | This class is used to return the image of one or more named views.Related to the Insert View gallery.... [more](ViewImageCache.md) |
+
+### Interfaces
+
+| Interface | Description |
+| --- | --- |
+| [IImageCache](IImageCache.md) | This is class Autodesk.AutoCAD.Ribbon.IImageCache. |

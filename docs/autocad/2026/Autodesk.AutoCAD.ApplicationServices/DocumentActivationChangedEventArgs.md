@@ -1,0 +1,26 @@
+### Description
+
+This class provides data for the `DocumentActivationChanged` event of the `DocumentCollection` class.
+
+### Class Hierarchy
+
+```
+Autodesk.AutoCAD.ApplicationServices.DocumentActivationChangedEventArgs
+```
+
+### C#
+
+```
+public sealed class DocumentActivationChangedEventArgs : EventArgs;
+```
+
+### Visual Basic
+
+```
+Public sealed Class DocumentActivationChangedEventArgs
+Inherits EventArgs
+```
+
+### Links
+
+[DocumentActivationChangedEventArgs Properties](https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-__MEMBERTYPE_Properties_Autodesk_AutoCAD_ApplicationServices_DocumentActivationChangedEventArgs.html)

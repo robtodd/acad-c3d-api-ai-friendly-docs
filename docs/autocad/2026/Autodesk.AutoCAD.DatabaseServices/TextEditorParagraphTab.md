@@ -1,0 +1,33 @@
+### Description
+
+This wraps the ObjectARX [AcDbTextEditorParagraphTab](https://help.autodesk.com/cloudhelp/2025/ENU/OARX-RefGuide/files/OARX-RefGuide-AcDbTextEditorParagraphTab.html) class.
+
+### C#
+
+```
+public struct TextEditorParagraphTab {
+  public enum ParagraphTabType {
+    LeftTab,
+    CenterTab,
+    RightTab,
+    DecimalTab
+  }
+}
+```
+
+### Visual Basic
+
+```
+Public Structure TextEditorParagraphTab
+  Public Enum ParagraphTabType
+    LeftTab
+    CenterTab
+    RightTab
+    DecimalTab
+  End Enum
+End Structure
+```
+
+### Links
+
+[TextEditorParagraphTab Enumerations](https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-__MEMBERTYPE_Enumerations_Autodesk_AutoCAD_DatabaseServices_TextEditorParagraphTab.html), [TextEditorParagraphTab Properties](https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-__MEMBERTYPE_Properties_Autodesk_AutoCAD_DatabaseServices_TextEditorParagraphTab.html)

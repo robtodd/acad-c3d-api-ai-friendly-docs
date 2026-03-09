@@ -1,0 +1,67 @@
+This class encapsulates the properties and operations of a connected alignment object.
+
+## Inheritance Hierarchy
+
+SystemObject\
+  Autodesk.Civil.DatabaseServicesConnectedAlignmentInfo\
+    [More](#fullInheritance)\
+\
+**Namespace:** [Autodesk.Civil.DatabaseServices](_index.md)\
+**Assembly:** AeccDbMgd (in AeccDbMgd.dll) Version: 13.8.0.1516
+
+## Syntax
+
+#### C#
+
+```
+public abstract class ConnectedAlignmentInfo
+```
+
+#### VB
+
+```
+Public MustInherit Class ConnectedAlignmentInfo
+```
+
+#### C++
+
+```
+public ref class ConnectedAlignmentInfo abstract
+```
+
+The ConnectedAlignmentInfo type exposes the following members.
+
+## Properties
+
+|  | Name | Description |
+| --- | --- | --- |
+|  | [ConnectionOverlapLengthIn](https://help.autodesk.com/cloudhelp/2026/ENU/Civil3D-API/files/html/0c37ca5d-4806-c58c-014d-26c6b36aab4a.htm) | Gets or sets overlap length to generate profile from the profile of incoming Alignment. |
+|  | [ConnectionOverlapLengthOut](https://help.autodesk.com/cloudhelp/2026/ENU/Civil3D-API/files/html/6929b569-7cb2-b516-ac31-e063af93bf5f.htm) | Gets or sets overlap length to generate profile from the profile of outgoing Alignment. |
+|  | [CurveGroupType](https://help.autodesk.com/cloudhelp/2026/ENU/Civil3D-API/files/html/e7112920-4bdc-cedb-f26d-6a6df87a18e5.htm) | Gets the curve group type of the connected Alignment. |
+|  | [GreaterThan180](https://help.autodesk.com/cloudhelp/2026/ENU/Civil3D-API/files/html/8675dcd8-b33e-281a-d2a8-f0162c52180d.htm) | Gets whether the curve group is greater than 180 or less than 180. set GreaterThan180 is not exposed because changing this property after creation will cause issues |
+|  | [IncomingParentAlignmentId](https://help.autodesk.com/cloudhelp/2026/ENU/Civil3D-API/files/html/b7a3802c-1c07-d620-68ce-f9f04f4a8896.htm) | Gets the ObjectId of the incoming parent alignment. |
+|  | [OffsetIn](https://help.autodesk.com/cloudhelp/2026/ENU/Civil3D-API/files/html/2379202a-274a-03b9-3d7d-16eae9c4a1f2.htm) | Gets or sets the offset value for incoming component. |
+|  | [OffsetOut](https://help.autodesk.com/cloudhelp/2026/ENU/Civil3D-API/files/html/591337a8-78b4-4246-2a11-d8415712cf28.htm) | Gets or sets the offset value for outgoing component. |
+|  | [OutgoingParentAlignmentId](https://help.autodesk.com/cloudhelp/2026/ENU/Civil3D-API/files/html/2ea1ae1e-fb69-a691-3575-dad6a51c0279.htm) | Gets the ObjectId of the outgoing parent alignment. |
+|  | [UpdateMode](https://help.autodesk.com/cloudhelp/2026/ENU/Civil3D-API/files/html/9d3dda3a-4eba-d73a-d8b9-570f722e229f.htm) | Gets or sets the update mode in relationship to the parent Alignment. |
+
+## Remarks
+
+ConnectedAlignmentInfo object would be invalid if the parent alignment is deleted.
+
+## See Also
+
+#### Reference
+
+[Autodesk.Civil.DatabaseServices Namespace](_index.md)
+
+## Inheritance Hierarchy
+
+SystemObject\
+  Autodesk.Civil.DatabaseServicesConnectedAlignmentInfo\
+    [Autodesk.Civil.DatabaseServicesConnectedAlignmentArcInfo](ConnectedAlignmentArcInfo.md)\
+    [Autodesk.Civil.DatabaseServicesConnectedAlignmentCCCInfo](ConnectedAlignmentCCCInfo.md)\
+    [Autodesk.Civil.DatabaseServicesConnectedAlignmentSCSInfo](ConnectedAlignmentSCSInfo.md)\
+    [Autodesk.Civil.DatabaseServicesConnectedAlignmentSCSSInfo](ConnectedAlignmentSCSSInfo.md)\
+    [Autodesk.Civil.DatabaseServicesConnectedAlignmentSSCSInfo](ConnectedAlignmentSSCSInfo.md)\
+    [Autodesk.Civil.DatabaseServicesConnectedAlignmentSSCSSInfo](ConnectedAlignmentSSCSSInfo.md)\

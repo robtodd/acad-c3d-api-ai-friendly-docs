@@ -16,6 +16,5 @@ venv/
 
 # Project-specific
 .cache/
-docs/
 *.log
 phase3_*.txt

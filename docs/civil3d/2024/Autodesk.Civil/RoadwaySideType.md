@@ -1,0 +1,39 @@
+An enumeration that defines the roadway side type.
+
+\
+\
+**Namespace:** [Autodesk.Civil](_index.md)\
+**Assembly:** AeccDbMgd (in AeccDbMgd.dll) Version: 13.6.2020.0
+
+## Syntax
+
+#### C#
+
+```
+public enum RoadwaySideType
+```
+
+#### VB
+
+```
+Public Enumeration RoadwaySideType
+```
+
+#### C++
+
+```
+public enum class RoadwaySideType
+```
+
+## Members
+
+| Member name | Value | Description |
+| --- | --- | --- |
+| Right | 0 |  |
+| Left | 1 |  |
+
+## See Also
+
+#### Reference
+
+[Autodesk.Civil Namespace](_index.md)

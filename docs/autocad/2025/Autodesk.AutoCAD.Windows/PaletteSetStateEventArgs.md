@@ -1,0 +1,26 @@
+### Description
+
+This class provides data for the `PaletteSetState` event.
+
+### Class Hierarchy
+
+```
+Autodesk.AutoCAD.Windows.PaletteSetStateEventArgs
+```
+
+### Visual Basic
+
+```
+Public sealed Class PaletteSetStateEventArgs
+Inherits EventArgs
+```
+
+### C#
+
+```
+public sealed class PaletteSetStateEventArgs : EventArgs;
+```
+
+### Links
+
+[PaletteSetStateEventArgs Properties](https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-__MEMBERTYPE_Properties_Autodesk_AutoCAD_Windows_PaletteSetStateEventArgs.html)

@@ -1,0 +1,27 @@
+### Description
+
+This wraps the ObjectARX [AcDbTextEditorCursor](https://help.autodesk.com/cloudhelp/2024/ENU/OARX-RefGuide/files/OARX-RefGuide-AcDbTextEditorCursor.html) class.
+
+### Class Hierarchy
+
+```
+Autodesk.AutoCAD.DatabaseServices.TextEditorSelectionbase
+    Autodesk.AutoCAD.DatabaseServices.TextEditorCursor
+```
+
+### Visual Basic
+
+```
+Public Class TextEditorCursor
+Inherits TextEditorSelectionbase
+```
+
+### C#
+
+```
+public class TextEditorCursor : TextEditorSelectionbase;
+```
+
+### Links
+
+[TextEditorCursor Properties](https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-__MEMBERTYPE_Properties_Autodesk_AutoCAD_DatabaseServices_TextEditorCursor.html)

@@ -1,0 +1,34 @@
+Enumerates how direction value text is capitalized.
+
+**Namespace:** [Autodesk.Civil](_index.md)\
+**Assembly:** AeccDbMgd (in AeccDbMgd.dll) Version: 13.5.3784.0
+
+## Syntax
+
+#### C#
+
+```
+public enum CapitalizationType
+```
+
+#### Visual Basic
+
+```
+Public Enumeration CapitalizationType
+```
+
+#### Visual C++
+
+```
+public enum class CapitalizationType
+```
+
+## Members
+
+|  | Member name | Value | Description |
+|  | MeterPerSecSquared | 202 |  |
+|  | FootPerSecSquared | 203 |  |
+
+## See Also
+
+[Autodesk.Civil Namespace](_index.md)

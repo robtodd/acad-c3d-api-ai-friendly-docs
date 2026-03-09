@@ -1,0 +1,73 @@
+A collection of alignment design checks, which can be applied to an alignment.
+
+## Inheritance Hierarchy
+
+SystemObject\
+  SystemMarshalByRefObject\
+    DisposableWrapper\
+      RXObject\
+        Drawable\
+          DBObject\
+            [Autodesk.Civil.DatabaseServicesDBObject](../Autodesk.Civil.DatabaseServices/DBObject.md)\
+              [Autodesk.Civil.DatabaseServices.StylesStyleBase](StyleBase.md)\
+                Autodesk.Civil.DatabaseServices.StylesAlignmentDesignCheckSet\
+                  [Autodesk.Civil.DatabaseServices.StylesProfileDesignCheckSet](ProfileDesignCheckSet.md)\
+\
+\
+**Namespace:** [Autodesk.Civil.DatabaseServices.Styles](_index.md)\
+**Assembly:** AeccDbMgd (in AeccDbMgd.dll) Version: 13.7.0.1276
+
+## Syntax
+
+#### C#
+
+```
+public class AlignmentDesignCheckSet : StyleBase
+```
+
+#### VB
+
+```
+Public Class AlignmentDesignCheckSet
+	Inherits StyleBase
+```
+
+#### C++
+
+```
+public ref class AlignmentDesignCheckSet : public StyleBase
+```
+
+The AlignmentDesignCheckSet type exposes the following members.
+
+## Properties
+
+|  | Name | Description |
+| --- | --- | --- |
+|  | [Application](https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/f85d82b8-ee0e-aad0-e206-59b3ca466dfb.htm) | Gets the Application associated with the DBObject. Not implemented.  (Inherited from [DBObject](../Autodesk.Civil.DatabaseServices/DBObject.md)) |
+|  | [CreateBy](https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/1179ac4a-7c00-621c-b8e6-095957e502c4.htm) | Gets or Sets the "Created by" string for the style. (Inherited from [StyleBase](StyleBase.md)) |
+|  | [DateCreated](https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/cf920906-27f1-f000-c883-c653a0f53715.htm) | Gets the "Date created" string for the style. (Inherited from [StyleBase](StyleBase.md)) |
+|  | [DateModified](https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/a71dd911-26ea-71ab-9d32-14b339d8ab33.htm) | Gets the "Date modified" string for the style. (Inherited from [StyleBase](StyleBase.md)) |
+|  | [Description](https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/382b5594-e8ce-5125-679e-79053902c674.htm) | Gets or sets the description.  (Inherited from [DBObject](../Autodesk.Civil.DatabaseServices/DBObject.md)) |
+|  | [Document](https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/872a64f4-e143-849d-43bd-302528e0cbac.htm) | Gets the Document associated with the DBObject. Not implemented.  (Inherited from [DBObject](../Autodesk.Civil.DatabaseServices/DBObject.md)) |
+|  | [IsUsed](https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/1a75c963-badb-6408-4c7d-4ced62451b84.htm) | Gets whether the style is used by other objects in the current drawing.  (Inherited from [DBObject](../Autodesk.Civil.DatabaseServices/DBObject.md)) |
+|  | [ModifiedBy](https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/ba8986c2-24cf-5f8f-8eff-4ed49b9fbc13.htm) | Gets the "Modified by" string for the style. (Inherited from [StyleBase](StyleBase.md)) |
+|  | [Name](https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/95ddfb29-1f21-cb76-e3d5-a3a94d376332.htm) | Sets the "Name" string for the style. (Inherited from [StyleBase](StyleBase.md)) |
+
+## Methods
+
+|  | Name | Description |
+| --- | --- | --- |
+|  | [AddDesignCheck](https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/e247a357-e35d-b180-17dc-690a7e850594.htm) | Add one design check into this AlignmentDesignCheckSet. |
+|  | [CopyAsSibling](https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/df096840-3077-60d3-8091-c960eaad5cfd.htm) | Copy the current style and add it to the parent node as a sibling.  (Inherited from [StyleBase](StyleBase.md)) |
+|  | [ExportTo(Database, StyleConflictResolverType)](https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/2efdddc4-7813-8c83-fa66-315b3a895ca7.htm) | Exports the current style to another drawing.  (Inherited from [StyleBase](StyleBase.md)) |
+|  | [GetAllDesignChecks](https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/edf6aa25-3888-e17a-8b76-49992b158467.htm) | Gets all design checks in this AlignmentDesignCheckSet. |
+|  | [RemoveAllDesignCheck](https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/bbc518a9-cfab-a7f7-f445-24e205927406.htm) | Remove all design checks from this AlignmentDesignCheckSet. |
+|  | [RemoveDesignCheck(AlignmentDesignCheck)](https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/f53ca716-ffe0-d89f-6d09-b0facbfe4cd5.htm) | Remove one design check from this AlignmentDesignCheckSet. |
+|  | [RemoveDesignCheck(AlignmentDesignCheckType, String)](https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/9773953b-fe22-660d-9ac7-4fd60192db27.htm) | Remove one design check from this AlignmentDesignCheckSet. |
+
+## See Also
+
+#### Reference
+
+[Autodesk.Civil.DatabaseServices.Styles Namespace](_index.md)

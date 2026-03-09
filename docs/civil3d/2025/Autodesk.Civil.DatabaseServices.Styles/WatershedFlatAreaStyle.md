@@ -1,0 +1,52 @@
+The WatershedBoundaryPointStyle class.
+
+## Inheritance Hierarchy
+
+SystemObject\
+  [T:Autodesk.Civil.CivilWrapper<AeccDbSurfaceStyle>]\
+    [Autodesk.Civil.DatabaseServices.StylesWatershedBaseStyle](WatershedBaseStyle.md)\
+      Autodesk.Civil.DatabaseServices.StylesWatershedFlatAreaStyle\
+\
+\
+**Namespace:** [Autodesk.Civil.DatabaseServices.Styles](_index.md)\
+**Assembly:** AeccDbMgd (in AeccDbMgd.dll) Version: 13.7.0.1276
+
+## Syntax
+
+#### C#
+
+```
+public sealed class WatershedFlatAreaStyle : WatershedBaseStyle
+```
+
+#### VB
+
+```
+Public NotInheritable Class WatershedFlatAreaStyle
+	Inherits WatershedBaseStyle
+```
+
+#### C++
+
+```
+public ref class WatershedFlatAreaStyle sealed : public WatershedBaseStyle
+```
+
+The WatershedFlatAreaStyle type exposes the following members.
+
+## Properties
+
+|  | Name | Description |
+| --- | --- | --- |
+|  | [Color](https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/9a23698f-e6b7-550a-44cc-986cb43dc752.htm) | Gets or sets color for watershed style.  (Inherited from [WatershedBaseStyle](WatershedBaseStyle.md)) |
+|  | [Hatch](https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/0f14c400-2995-18e5-d83d-9fc62530c2cf.htm) | Gets the hatch information for watershed style.  (Inherited from [WatershedBaseStyle](WatershedBaseStyle.md)) |
+|  | [HatchPattern](https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/98180091-f1d3-02ce-afa3-b8f3077b3a25.htm) | **Obsolete.**  Gets or sets the hatch pattern by name for watershed style.  (Inherited from [WatershedBaseStyle](WatershedBaseStyle.md)) |
+|  | [LinetypeId](https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/3acad3f0-a842-e614-a10f-b488671a1704.htm) | Gets or sets line type by ObjectId for watershed style.  (Inherited from [WatershedBaseStyle](WatershedBaseStyle.md)) |
+|  | [LinetypeName](https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/a2e8a0aa-577f-5b33-4ef1-5e5255cd713b.htm) | Gets or sets line type by name for watershed style.  (Inherited from [WatershedBaseStyle](WatershedBaseStyle.md)) |
+|  | [UseHatching](https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/df87ace0-edf1-96c0-4278-2774313de409.htm) | Specifies whether to use hatching for watershed style.  (Inherited from [WatershedBaseStyle](WatershedBaseStyle.md)) |
+
+## See Also
+
+#### Reference
+
+[Autodesk.Civil.DatabaseServices.Styles Namespace](_index.md)
