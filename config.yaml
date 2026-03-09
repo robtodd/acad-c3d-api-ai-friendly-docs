@@ -1,0 +1,73 @@
+products:
+  - name: autocad
+    product_code: OARX
+    versions: [2023, 2024, 2025, 2026]
+    # Content is at: https://help.autodesk.com/cloudhelp/{version}/ENU/OARX-ManagedRefGuide/files/{guid}.html
+    content_url_template: "https://help.autodesk.com/cloudhelp/{version}/ENU/OARX-ManagedRefGuide/files/{guid}.html"
+    guid_pattern: "OARX-ManagedRefGuide-{namespace_underscored}"
+    # SPA URLs use: https://help.autodesk.com/view/OARX/{version}/ENU/?guid={guid}
+    spa_url_template: "https://help.autodesk.com/view/OARX/{version}/ENU/?guid={guid}"
+    known_namespaces:
+      - Autodesk.AutoCAD
+      - Autodesk.AutoCAD.AcInfoCenterConn
+      - Autodesk.AutoCAD.ApplicationServices
+      - Autodesk.AutoCAD.ApplicationServices.Core
+      - Autodesk.AutoCAD.BoundaryRepresentation
+      - Autodesk.AutoCAD.Colors
+      - Autodesk.AutoCAD.ComponentModel
+      - Autodesk.AutoCAD.Customization
+      - Autodesk.AutoCAD.DatabaseServices
+      - Autodesk.AutoCAD.DatabaseServices.Filters
+      - Autodesk.AutoCAD.DataExtraction
+      - Autodesk.AutoCAD.EditorInput
+      - Autodesk.AutoCAD.Geometry
+      - Autodesk.AutoCAD.GraphicsInterface
+      - Autodesk.AutoCAD.GraphicsSystem
+      - Autodesk.AutoCAD.LayerManager
+      - Autodesk.AutoCAD.PlottingServices
+      - Autodesk.AutoCAD.Publishing
+      - Autodesk.AutoCAD.Ribbon
+      - Autodesk.AutoCAD.Runtime
+      - Autodesk.AutoCAD.Windows
+      - Autodesk.AutoCAD.Windows.BGPublish
+      - Autodesk.AutoCAD.Windows.ToolPalette
+      - Autodesk.Windows
+      - Autodesk.Windows.Forms
+      - Autodesk.Windows.Media
+      - Autodesk.Windows.Palettes
+      - Autodesk.Windows.Palettes.Controls
+      - Autodesk.Windows.Themes
+      - Autodesk.Windows.ToolBars
+
+  - name: civil3d
+    product_code: CIV3D
+    versions: [2023, 2024, 2025, 2026]
+    # Content is at: https://help.autodesk.com/cloudhelp/{version}/ENU/Civil3D-API/files/html/{guid}.htm
+    content_url_template: "https://help.autodesk.com/cloudhelp/{version}/ENU/Civil3D-API/files/html/{guid}.htm"
+    # SPA URLs use: https://help.autodesk.com/view/CIV3D/{version}/ENU/?guid={guid}
+    spa_url_template: "https://help.autodesk.com/view/CIV3D/{version}/ENU/?guid={guid}"
+    # GUIDs are stable across versions (2023-2026 use same GUIDs)
+    known_namespaces:
+      - namespace: Autodesk.Civil
+        guid: "89ffd413-aada-d770-e322-89dfa7b99369"
+      - namespace: Autodesk.Civil.ApplicationServices
+        guid: "dbdbee94-c87b-6fa4-afc1-5f3faa5b5220"
+      - namespace: Autodesk.Civil.DatabaseServices
+        guid: "73fd1950-ee31-00b8-4872-c3f328ea1331"
+      - namespace: Autodesk.Civil.DatabaseServices.Styles
+        guid: "b9f8f1ba-4f26-79a8-6354-46973d084161"
+      - namespace: Autodesk.Civil.DataShortcuts
+        guid: "299173e1-d4f1-a572-539d-f800a22b7cd8"
+      - namespace: Autodesk.Civil.Runtime
+        guid: "a8f147ff-a6f7-57a3-41c0-f44ff51f5d81"
+      - namespace: Autodesk.Civil.Settings
+        guid: "b7139987-5e0a-7d2d-85f1-1cf623575d72"
+
+# Beehive bookmark API – resolves SPA GUIDs to CloudHelp content URLs
+beehive_bookmark_url: "https://beehive.autodesk.com/community/service/rest/cloudhelp/resource/cloudhelpchannel/bookmark/"
+
+output_dir: "./docs"
+cache_dir: "./.cache"
+manifest_path: "./manifest.json"
+concurrency: 3
+delay_seconds: 0.4

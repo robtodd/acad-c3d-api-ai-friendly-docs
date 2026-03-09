@@ -1,0 +1,1162 @@
+[
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD.AcInfoCenterConn",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_AcInfoCenterConn",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_AcInfoCenterConn.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_AcInfoCenterConn"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD.ApplicationServices",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD.ApplicationServices.Core",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices_Core",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices_Core.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices_Core"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD.BoundaryRepresentation",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_BoundaryRepresentation",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_BoundaryRepresentation.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_BoundaryRepresentation"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD.Colors",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Colors",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Colors.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Colors"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD.ComponentModel",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_ComponentModel",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_ComponentModel.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_ComponentModel"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD.Customization",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Customization",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Customization.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Customization"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD.DataExtraction",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_DataExtraction",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_DataExtraction.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_DataExtraction"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD.DatabaseServices",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD.DatabaseServices.Filters",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices_Filters",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices_Filters.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices_Filters"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD.EditorInput",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_EditorInput",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_EditorInput.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_EditorInput"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD.Geometry",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Geometry",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Geometry.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Geometry"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD.GraphicsInterface",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsInterface",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsInterface.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsInterface"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD.GraphicsSystem",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsSystem",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsSystem.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsSystem"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD.LayerManager",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_LayerManager",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_LayerManager.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_LayerManager"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD.PlottingServices",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_PlottingServices",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_PlottingServices.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_PlottingServices"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD.Publishing",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Publishing",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Publishing.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Publishing"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD.Ribbon",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Ribbon",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Ribbon.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Ribbon"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD.Runtime",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Runtime",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Runtime.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Runtime"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD.Windows",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD.Windows.BGPublish",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows_BGPublish",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows_BGPublish.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows_BGPublish"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.AutoCAD.Windows.ToolPalette",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows_ToolPalette",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows_ToolPalette.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows_ToolPalette"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.Windows",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.Windows.Forms",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows_Forms",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows_Forms.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows_Forms"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.Windows.Palettes",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows_Palettes",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows_Palettes.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows_Palettes"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.Windows.Palettes.Controls",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows_Palettes_Controls",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows_Palettes_Controls.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows_Palettes_Controls"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.Windows.Themes",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows_Themes",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows_Themes.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows_Themes"
+  },
+  {
+    "product": "autocad",
+    "version": 2023,
+    "namespace": "Autodesk.Windows.ToolBars",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows_ToolBars",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows_ToolBars.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2023/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows_ToolBars"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD.AcInfoCenterConn",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_AcInfoCenterConn",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_AcInfoCenterConn.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_AcInfoCenterConn"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD.ApplicationServices",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD.ApplicationServices.Core",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices_Core",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices_Core.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices_Core"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD.BoundaryRepresentation",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_BoundaryRepresentation",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_BoundaryRepresentation.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_BoundaryRepresentation"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD.Colors",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Colors",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Colors.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Colors"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD.ComponentModel",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_ComponentModel",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_ComponentModel.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_ComponentModel"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD.Customization",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Customization",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Customization.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Customization"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD.DataExtraction",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_DataExtraction",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_DataExtraction.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_DataExtraction"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD.DatabaseServices",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD.DatabaseServices.Filters",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices_Filters",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices_Filters.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices_Filters"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD.EditorInput",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_EditorInput",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_EditorInput.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_EditorInput"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD.Geometry",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Geometry",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Geometry.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Geometry"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD.GraphicsInterface",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsInterface",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsInterface.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsInterface"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD.GraphicsSystem",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsSystem",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsSystem.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsSystem"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD.LayerManager",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_LayerManager",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_LayerManager.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_LayerManager"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD.PlottingServices",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_PlottingServices",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_PlottingServices.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_PlottingServices"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD.Publishing",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Publishing",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Publishing.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Publishing"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD.Ribbon",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Ribbon",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Ribbon.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Ribbon"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD.Runtime",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Runtime",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Runtime.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Runtime"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD.Windows",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD.Windows.BGPublish",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows_BGPublish",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows_BGPublish.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows_BGPublish"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.AutoCAD.Windows.ToolPalette",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows_ToolPalette",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows_ToolPalette.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows_ToolPalette"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.Windows",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.Windows.Forms",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows_Forms",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows_Forms.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows_Forms"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.Windows.Palettes",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows_Palettes",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows_Palettes.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows_Palettes"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.Windows.Palettes.Controls",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows_Palettes_Controls",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows_Palettes_Controls.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows_Palettes_Controls"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.Windows.Themes",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows_Themes",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows_Themes.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows_Themes"
+  },
+  {
+    "product": "autocad",
+    "version": 2024,
+    "namespace": "Autodesk.Windows.ToolBars",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows_ToolBars",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows_ToolBars.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2024/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows_ToolBars"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD.AcInfoCenterConn",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_AcInfoCenterConn",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_AcInfoCenterConn.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_AcInfoCenterConn"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD.ApplicationServices",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD.ApplicationServices.Core",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices_Core",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices_Core.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices_Core"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD.BoundaryRepresentation",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_BoundaryRepresentation",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_BoundaryRepresentation.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_BoundaryRepresentation"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD.Colors",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Colors",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Colors.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Colors"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD.ComponentModel",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_ComponentModel",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_ComponentModel.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_ComponentModel"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD.Customization",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Customization",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Customization.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Customization"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD.DataExtraction",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_DataExtraction",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_DataExtraction.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_DataExtraction"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD.DatabaseServices",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD.DatabaseServices.Filters",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices_Filters",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices_Filters.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices_Filters"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD.EditorInput",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_EditorInput",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_EditorInput.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_EditorInput"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD.Geometry",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Geometry",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Geometry.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Geometry"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD.GraphicsInterface",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsInterface",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsInterface.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsInterface"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD.GraphicsSystem",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsSystem",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsSystem.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsSystem"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD.LayerManager",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_LayerManager",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_LayerManager.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_LayerManager"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD.PlottingServices",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_PlottingServices",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_PlottingServices.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_PlottingServices"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD.Publishing",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Publishing",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Publishing.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Publishing"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD.Ribbon",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Ribbon",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Ribbon.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Ribbon"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD.Runtime",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Runtime",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Runtime.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Runtime"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD.Windows",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD.Windows.BGPublish",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows_BGPublish",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows_BGPublish.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows_BGPublish"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.AutoCAD.Windows.ToolPalette",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows_ToolPalette",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows_ToolPalette.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows_ToolPalette"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.Windows",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.Windows.Forms",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows_Forms",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows_Forms.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows_Forms"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.Windows.Media",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows_Media",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows_Media.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows_Media"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.Windows.Palettes",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows_Palettes",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows_Palettes.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows_Palettes"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.Windows.Palettes.Controls",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows_Palettes_Controls",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows_Palettes_Controls.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows_Palettes_Controls"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.Windows.Themes",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows_Themes",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows_Themes.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows_Themes"
+  },
+  {
+    "product": "autocad",
+    "version": 2025,
+    "namespace": "Autodesk.Windows.ToolBars",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows_ToolBars",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows_ToolBars.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows_ToolBars"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.AutoCAD",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.AutoCAD.AcInfoCenterConn",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_AcInfoCenterConn",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_AcInfoCenterConn.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_AcInfoCenterConn"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.AutoCAD.ApplicationServices",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.AutoCAD.ApplicationServices.Core",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices_Core",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices_Core.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_ApplicationServices_Core"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.AutoCAD.BoundaryRepresentation",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_BoundaryRepresentation",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_BoundaryRepresentation.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_BoundaryRepresentation"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.AutoCAD.Colors",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Colors",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Colors.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Colors"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.AutoCAD.ComponentModel",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_ComponentModel",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_ComponentModel.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_ComponentModel"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.AutoCAD.Customization",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Customization",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Customization.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Customization"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.AutoCAD.DataExtraction",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_DataExtraction",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_DataExtraction.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_DataExtraction"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.AutoCAD.DatabaseServices",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.AutoCAD.DatabaseServices.Filters",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices_Filters",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices_Filters.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_DatabaseServices_Filters"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.AutoCAD.EditorInput",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_EditorInput",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_EditorInput.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_EditorInput"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.AutoCAD.Geometry",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Geometry",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Geometry.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Geometry"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.AutoCAD.GraphicsInterface",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsInterface",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsInterface.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsInterface"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.AutoCAD.GraphicsSystem",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsSystem",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsSystem.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_GraphicsSystem"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.AutoCAD.LayerManager",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_LayerManager",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_LayerManager.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_LayerManager"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.AutoCAD.PlottingServices",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_PlottingServices",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_PlottingServices.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_PlottingServices"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.AutoCAD.Publishing",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Publishing",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Publishing.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Publishing"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.AutoCAD.Ribbon",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Ribbon",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Ribbon.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Ribbon"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.AutoCAD.Runtime",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Runtime",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Runtime.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Runtime"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.AutoCAD.Windows",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.AutoCAD.Windows.ToolPalette",
+    "guid": "OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows_ToolPalette",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows_ToolPalette.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_AutoCAD_Windows_ToolPalette"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.Windows",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.Windows.Forms",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows_Forms",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows_Forms.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows_Forms"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.Windows.Media",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows_Media",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows_Media.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows_Media"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.Windows.Palettes",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows_Palettes",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows_Palettes.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows_Palettes"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.Windows.Palettes.Controls",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows_Palettes_Controls",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows_Palettes_Controls.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows_Palettes_Controls"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.Windows.Themes",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows_Themes",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows_Themes.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows_Themes"
+  },
+  {
+    "product": "autocad",
+    "version": 2026,
+    "namespace": "Autodesk.Windows.ToolBars",
+    "guid": "OARX-ManagedRefGuide-Autodesk_Windows_ToolBars",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/OARX-ManagedRefGuide/files/OARX-ManagedRefGuide-Autodesk_Windows_ToolBars.html",
+    "spa_url": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-Autodesk_Windows_ToolBars"
+  },
+  {
+    "product": "civil3d",
+    "version": 2023,
+    "namespace": "Autodesk.Civil",
+    "guid": "89ffd413-aada-d770-e322-89dfa7b99369",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/Civil3D-API/files/html/89ffd413-aada-d770-e322-89dfa7b99369.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2023/ENU/?guid=89ffd413-aada-d770-e322-89dfa7b99369"
+  },
+  {
+    "product": "civil3d",
+    "version": 2023,
+    "namespace": "Autodesk.Civil.ApplicationServices",
+    "guid": "dbdbee94-c87b-6fa4-afc1-5f3faa5b5220",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/Civil3D-API/files/html/dbdbee94-c87b-6fa4-afc1-5f3faa5b5220.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2023/ENU/?guid=dbdbee94-c87b-6fa4-afc1-5f3faa5b5220"
+  },
+  {
+    "product": "civil3d",
+    "version": 2023,
+    "namespace": "Autodesk.Civil.DataShortcuts",
+    "guid": "299173e1-d4f1-a572-539d-f800a22b7cd8",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/Civil3D-API/files/html/299173e1-d4f1-a572-539d-f800a22b7cd8.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2023/ENU/?guid=299173e1-d4f1-a572-539d-f800a22b7cd8"
+  },
+  {
+    "product": "civil3d",
+    "version": 2023,
+    "namespace": "Autodesk.Civil.DatabaseServices",
+    "guid": "73fd1950-ee31-00b8-4872-c3f328ea1331",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/Civil3D-API/files/html/73fd1950-ee31-00b8-4872-c3f328ea1331.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2023/ENU/?guid=73fd1950-ee31-00b8-4872-c3f328ea1331"
+  },
+  {
+    "product": "civil3d",
+    "version": 2023,
+    "namespace": "Autodesk.Civil.DatabaseServices.Styles",
+    "guid": "b9f8f1ba-4f26-79a8-6354-46973d084161",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/Civil3D-API/files/html/b9f8f1ba-4f26-79a8-6354-46973d084161.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2023/ENU/?guid=b9f8f1ba-4f26-79a8-6354-46973d084161"
+  },
+  {
+    "product": "civil3d",
+    "version": 2023,
+    "namespace": "Autodesk.Civil.Runtime",
+    "guid": "a8f147ff-a6f7-57a3-41c0-f44ff51f5d81",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/Civil3D-API/files/html/a8f147ff-a6f7-57a3-41c0-f44ff51f5d81.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2023/ENU/?guid=a8f147ff-a6f7-57a3-41c0-f44ff51f5d81"
+  },
+  {
+    "product": "civil3d",
+    "version": 2023,
+    "namespace": "Autodesk.Civil.Settings",
+    "guid": "b7139987-5e0a-7d2d-85f1-1cf623575d72",
+    "content_url": "https://help.autodesk.com/cloudhelp/2023/ENU/Civil3D-API/files/html/b7139987-5e0a-7d2d-85f1-1cf623575d72.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2023/ENU/?guid=b7139987-5e0a-7d2d-85f1-1cf623575d72"
+  },
+  {
+    "product": "civil3d",
+    "version": 2024,
+    "namespace": "Autodesk.Civil",
+    "guid": "89ffd413-aada-d770-e322-89dfa7b99369",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/Civil3D-API/files/html/89ffd413-aada-d770-e322-89dfa7b99369.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2024/ENU/?guid=89ffd413-aada-d770-e322-89dfa7b99369"
+  },
+  {
+    "product": "civil3d",
+    "version": 2024,
+    "namespace": "Autodesk.Civil.ApplicationServices",
+    "guid": "dbdbee94-c87b-6fa4-afc1-5f3faa5b5220",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/Civil3D-API/files/html/dbdbee94-c87b-6fa4-afc1-5f3faa5b5220.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2024/ENU/?guid=dbdbee94-c87b-6fa4-afc1-5f3faa5b5220"
+  },
+  {
+    "product": "civil3d",
+    "version": 2024,
+    "namespace": "Autodesk.Civil.DataShortcuts",
+    "guid": "299173e1-d4f1-a572-539d-f800a22b7cd8",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/Civil3D-API/files/html/299173e1-d4f1-a572-539d-f800a22b7cd8.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2024/ENU/?guid=299173e1-d4f1-a572-539d-f800a22b7cd8"
+  },
+  {
+    "product": "civil3d",
+    "version": 2024,
+    "namespace": "Autodesk.Civil.DatabaseServices",
+    "guid": "73fd1950-ee31-00b8-4872-c3f328ea1331",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/Civil3D-API/files/html/73fd1950-ee31-00b8-4872-c3f328ea1331.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2024/ENU/?guid=73fd1950-ee31-00b8-4872-c3f328ea1331"
+  },
+  {
+    "product": "civil3d",
+    "version": 2024,
+    "namespace": "Autodesk.Civil.DatabaseServices.Styles",
+    "guid": "b9f8f1ba-4f26-79a8-6354-46973d084161",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/Civil3D-API/files/html/b9f8f1ba-4f26-79a8-6354-46973d084161.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2024/ENU/?guid=b9f8f1ba-4f26-79a8-6354-46973d084161"
+  },
+  {
+    "product": "civil3d",
+    "version": 2024,
+    "namespace": "Autodesk.Civil.Runtime",
+    "guid": "a8f147ff-a6f7-57a3-41c0-f44ff51f5d81",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/Civil3D-API/files/html/a8f147ff-a6f7-57a3-41c0-f44ff51f5d81.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2024/ENU/?guid=a8f147ff-a6f7-57a3-41c0-f44ff51f5d81"
+  },
+  {
+    "product": "civil3d",
+    "version": 2024,
+    "namespace": "Autodesk.Civil.Settings",
+    "guid": "b7139987-5e0a-7d2d-85f1-1cf623575d72",
+    "content_url": "https://help.autodesk.com/cloudhelp/2024/ENU/Civil3D-API/files/html/b7139987-5e0a-7d2d-85f1-1cf623575d72.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2024/ENU/?guid=b7139987-5e0a-7d2d-85f1-1cf623575d72"
+  },
+  {
+    "product": "civil3d",
+    "version": 2025,
+    "namespace": "Autodesk.Civil",
+    "guid": "89ffd413-aada-d770-e322-89dfa7b99369",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/89ffd413-aada-d770-e322-89dfa7b99369.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2025/ENU/?guid=89ffd413-aada-d770-e322-89dfa7b99369"
+  },
+  {
+    "product": "civil3d",
+    "version": 2025,
+    "namespace": "Autodesk.Civil.ApplicationServices",
+    "guid": "dbdbee94-c87b-6fa4-afc1-5f3faa5b5220",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/dbdbee94-c87b-6fa4-afc1-5f3faa5b5220.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2025/ENU/?guid=dbdbee94-c87b-6fa4-afc1-5f3faa5b5220"
+  },
+  {
+    "product": "civil3d",
+    "version": 2025,
+    "namespace": "Autodesk.Civil.DataShortcuts",
+    "guid": "299173e1-d4f1-a572-539d-f800a22b7cd8",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/299173e1-d4f1-a572-539d-f800a22b7cd8.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2025/ENU/?guid=299173e1-d4f1-a572-539d-f800a22b7cd8"
+  },
+  {
+    "product": "civil3d",
+    "version": 2025,
+    "namespace": "Autodesk.Civil.DatabaseServices",
+    "guid": "73fd1950-ee31-00b8-4872-c3f328ea1331",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/73fd1950-ee31-00b8-4872-c3f328ea1331.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2025/ENU/?guid=73fd1950-ee31-00b8-4872-c3f328ea1331"
+  },
+  {
+    "product": "civil3d",
+    "version": 2025,
+    "namespace": "Autodesk.Civil.DatabaseServices.Styles",
+    "guid": "b9f8f1ba-4f26-79a8-6354-46973d084161",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/b9f8f1ba-4f26-79a8-6354-46973d084161.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2025/ENU/?guid=b9f8f1ba-4f26-79a8-6354-46973d084161"
+  },
+  {
+    "product": "civil3d",
+    "version": 2025,
+    "namespace": "Autodesk.Civil.Runtime",
+    "guid": "a8f147ff-a6f7-57a3-41c0-f44ff51f5d81",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/a8f147ff-a6f7-57a3-41c0-f44ff51f5d81.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2025/ENU/?guid=a8f147ff-a6f7-57a3-41c0-f44ff51f5d81"
+  },
+  {
+    "product": "civil3d",
+    "version": 2025,
+    "namespace": "Autodesk.Civil.Settings",
+    "guid": "b7139987-5e0a-7d2d-85f1-1cf623575d72",
+    "content_url": "https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-API/files/html/b7139987-5e0a-7d2d-85f1-1cf623575d72.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2025/ENU/?guid=b7139987-5e0a-7d2d-85f1-1cf623575d72"
+  },
+  {
+    "product": "civil3d",
+    "version": 2026,
+    "namespace": "Autodesk.Civil",
+    "guid": "89ffd413-aada-d770-e322-89dfa7b99369",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/Civil3D-API/files/html/89ffd413-aada-d770-e322-89dfa7b99369.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2026/ENU/?guid=89ffd413-aada-d770-e322-89dfa7b99369"
+  },
+  {
+    "product": "civil3d",
+    "version": 2026,
+    "namespace": "Autodesk.Civil.ApplicationServices",
+    "guid": "dbdbee94-c87b-6fa4-afc1-5f3faa5b5220",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/Civil3D-API/files/html/dbdbee94-c87b-6fa4-afc1-5f3faa5b5220.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2026/ENU/?guid=dbdbee94-c87b-6fa4-afc1-5f3faa5b5220"
+  },
+  {
+    "product": "civil3d",
+    "version": 2026,
+    "namespace": "Autodesk.Civil.DataShortcuts",
+    "guid": "299173e1-d4f1-a572-539d-f800a22b7cd8",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/Civil3D-API/files/html/299173e1-d4f1-a572-539d-f800a22b7cd8.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2026/ENU/?guid=299173e1-d4f1-a572-539d-f800a22b7cd8"
+  },
+  {
+    "product": "civil3d",
+    "version": 2026,
+    "namespace": "Autodesk.Civil.DatabaseServices",
+    "guid": "73fd1950-ee31-00b8-4872-c3f328ea1331",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/Civil3D-API/files/html/73fd1950-ee31-00b8-4872-c3f328ea1331.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2026/ENU/?guid=73fd1950-ee31-00b8-4872-c3f328ea1331"
+  },
+  {
+    "product": "civil3d",
+    "version": 2026,
+    "namespace": "Autodesk.Civil.DatabaseServices.Styles",
+    "guid": "b9f8f1ba-4f26-79a8-6354-46973d084161",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/Civil3D-API/files/html/b9f8f1ba-4f26-79a8-6354-46973d084161.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2026/ENU/?guid=b9f8f1ba-4f26-79a8-6354-46973d084161"
+  },
+  {
+    "product": "civil3d",
+    "version": 2026,
+    "namespace": "Autodesk.Civil.Runtime",
+    "guid": "a8f147ff-a6f7-57a3-41c0-f44ff51f5d81",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/Civil3D-API/files/html/a8f147ff-a6f7-57a3-41c0-f44ff51f5d81.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2026/ENU/?guid=a8f147ff-a6f7-57a3-41c0-f44ff51f5d81"
+  },
+  {
+    "product": "civil3d",
+    "version": 2026,
+    "namespace": "Autodesk.Civil.Settings",
+    "guid": "b7139987-5e0a-7d2d-85f1-1cf623575d72",
+    "content_url": "https://help.autodesk.com/cloudhelp/2026/ENU/Civil3D-API/files/html/b7139987-5e0a-7d2d-85f1-1cf623575d72.htm",
+    "spa_url": "https://help.autodesk.com/view/CIV3D/2026/ENU/?guid=b7139987-5e0a-7d2d-85f1-1cf623575d72"
+  }
+]
